@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  font-family:
+    "Inter",
+    "PingFang SC",
+    "Microsoft YaHei",
+    sans-serif;
+  background: #020617;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  height: 100vh;
+}
+
+@theme {
+  --color-slate-925: #0a1224;
+}
+
+@utility card {
+  @apply rounded-3xl border border-slate-800 bg-slate-900/80 p-4 shadow-lg shadow-black/10;
+}
+
+@utility input {
+  @apply w-full rounded-2xl border border-slate-800 bg-slate-900 px-4 py-3 text-sm text-slate-100 outline-none transition placeholder:text-slate-500 focus:border-cyan-500 focus:ring-2 focus:ring-cyan-500/20;
+}
+
+@utility button-primary {
+  @apply rounded-2xl bg-cyan-400 px-4 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300 disabled:cursor-not-allowed disabled:bg-slate-700 disabled:text-slate-400;
+}
+
+@utility button-secondary {
+  @apply rounded-2xl border border-amber-400/30 bg-amber-500/10 px-4 py-3 text-sm font-semibold text-amber-100 transition hover:bg-amber-500/20 disabled:cursor-not-allowed disabled:border-slate-700 disabled:bg-slate-900 disabled:text-slate-500;
+}
+
+@utility metric {
+  @apply rounded-2xl border border-slate-800 bg-slate-950/80 p-3;
+}
+
+@utility metric-value {
+  @apply text-lg font-semibold text-slate-100;
+}
+
+@utility metric-label {
+  @apply mt-1 text-xs text-slate-500;
+}
+
+@utility message {
+  @apply max-w-[85%] rounded-3xl px-4 py-3 shadow-lg shadow-black/10;
+}

@@ -1,0 +1,19 @@
+{
+  "name": "pm-logic-master-cloudflare",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "hono": "^4.10.1",
+    "jose": "^6.1.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260425.0",
+    "typescript": "^6.0.3",
+    "wrangler": "^4.13.2"
+  }
+}

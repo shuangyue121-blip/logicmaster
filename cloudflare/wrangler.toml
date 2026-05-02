@@ -1,0 +1,12 @@
+name = "pm-logic-master-api"
+main = "src/index.ts"
+compatibility_date = "2026-04-29"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pm-logic-master"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[vars]
+CLERK_ISSUER = "https://clerk.YOUR_DOMAIN.com"
+CLERK_JWKS_URL = "https://clerk.YOUR_DOMAIN.com/.well-known/jwks.json"
